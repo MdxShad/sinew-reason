@@ -8,7 +8,7 @@ export const IMPORT_SYNC_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'You can bring data into LiftShift a few different ways. Pick the method that matches your app and comfort level.',
+        'You can bring data into Sinew & Reason a few different ways. Pick the method that matches your app and comfort level.',
     },
   ],
   cta: {
@@ -29,14 +29,14 @@ export const IMPORT_SYNC_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Log in with your Hevy credentials. LiftShift uses your own backend to retrieve a short-lived auth token, pulls your workouts, and converts them into a standard set format used across the app.',
+            'Log in with your Hevy credentials. Sinew & Reason uses your own backend to retrieve a short-lived auth token, pulls your workouts, and converts them into a standard set format used across the app.',
         },
         {
           type: 'callout',
           tone: 'warning',
           title: 'Language & date formats',
           text:
-            'If the source app uses a non-English locale, date parsing can break. If LiftShift says it "couldn\'t parse workout dates", switch the exporting app to English and try again.',
+            'If the source app uses a non-English locale, date parsing can break. If Sinew & Reason says it "couldn\'t parse workout dates", switch the exporting app to English and try again.',
         },
       ],
     },
@@ -48,7 +48,7 @@ export const IMPORT_SYNC_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'If you have Hevy Pro, use your API key. LiftShift validates the key and fetches workouts through the official API endpoint, then maps them into the same internal format.',
+            'If you have Hevy Pro, use your API key. Sinew & Reason validates the key and fetches workouts through the official API endpoint, then maps them into the same internal format.',
         },
       ],
     },
@@ -60,7 +60,7 @@ export const IMPORT_SYNC_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Lyfta sync uses your API key to fetch workouts and workout summaries, then normalizes them to LiftShift\'s set format.',
+            'Lyfta sync uses your API key to fetch workouts and workout summaries, then normalizes them to Sinew & Reason\'s set format.',
         },
       ],
     },
@@ -72,14 +72,14 @@ export const IMPORT_SYNC_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'CSV import is the most universal option. LiftShift detects column meanings (exercise name, weight, reps, date, set type), supports different date formats, and converts units when needed.',
+            'CSV import is the most universal option. Sinew & Reason detects column meanings (exercise name, weight, reps, date, set type), supports different date formats, and converts units when needed.',
         },
         {
           type: 'callout',
           tone: 'note',
           title: 'Best-effort field matching',
           text:
-            'Different apps export slightly different columns. LiftShift uses "best effort" matching so you can upload most CSV formats without manual mapping.',
+            'Different apps export slightly different columns. Sinew & Reason uses "best effort" matching so you can upload most CSV formats without manual mapping.',
         },
       ],
     },
@@ -91,7 +91,7 @@ export const IMPORT_SYNC_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Switched from Strong to Hevy? Use both? LiftShift can merge data from multiple sources into one unified dashboard. Add a second source anytime via "Import" → "Add data source".',
+            'Switched from Strong to Hevy? Use both? Sinew & Reason can merge data from multiple sources into one unified dashboard. Add a second source anytime via "Import" → "Add data source".',
         },
         {
           type: 'ul',

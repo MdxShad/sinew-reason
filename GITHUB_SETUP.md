@@ -11,7 +11,7 @@ A comprehensive workout visualizer that transforms Hevy app CSV exports into pow
 
 **Full Description:**
 ```
-LiftShift transforms your Hevy app workout CSV exports into comprehensive analytics and visualizations. Track your training volume, monitor personal records, analyze exercise performance, and get real-time feedback on your workout sets.
+Sinew & Reason transforms your Hevy app workout CSV exports into comprehensive analytics and visualizations. Track your training volume, monitor personal records, analyze exercise performance, and get real-time feedback on your workout sets.
 
 ✨ Features:
 - Dashboard with volume trends and workout distribution
@@ -42,7 +42,7 @@ Add these topics to improve discoverability (GitHub → Settings → Topics):
 ## 3. Links to Add
 
 ### About Section (GitHub → Settings → Options):
-- **Website:** Your deployed URL (https://liftshift.app)
+- **Website:** Your deployed URL (https://sinew-reason.vercel.app)
 - **Discussions:** Enable GitHub Discussions for community support
 
 ### Repository Links (in README):
@@ -70,7 +70,7 @@ In GitHub repository settings:
 Add a build status badge. For GitHub Actions, add to README:
 
 ```markdown
-![Build Status](https://github.com/YOUR_USERNAME/LiftShift/workflows/Build%20and%20Deploy/badge.svg)
+![Build Status](https://github.com/YOUR_USERNAME/Sinew & Reason/workflows/Build%20and%20Deploy/badge.svg)
 ```
 
 ## 6. Environment Secrets (Optional)
@@ -101,10 +101,10 @@ See [DEPLOYMENT.md](./DEPLOYMENT.md) for the recommended split deployment:
 Popular badges to add to README:
 
 ```markdown
-[![GitHub stars](https://img.shields.io/github/stars/aree6/LiftShift.svg?style=flat-square)](https://github.com/aree6/LiftShift)
-[![GitHub forks](https://img.shields.io/github/forks/aree6/LiftShift.svg?style=flat-square)](https://github.com/aree6/LiftShift)
-[![GitHub issues](https://img.shields.io/github/issues/aree6/LiftShift.svg?style=flat-square)](https://github.com/aree6/LiftShift/issues)
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/aree6/LiftShift/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/MdxShad/sinew-reason.svg?style=flat-square)](https://github.com/MdxShad/sinew-reason)
+[![GitHub forks](https://img.shields.io/github/forks/MdxShad/sinew-reason.svg?style=flat-square)](https://github.com/MdxShad/sinew-reason)
+[![GitHub issues](https://img.shields.io/github/issues/MdxShad/sinew-reason.svg?style=flat-square)](https://github.com/MdxShad/sinew-reason/issues)
+[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/MdxShad/sinew-reason/blob/main/LICENSE)
 ```
 
 ## 10. Publish to npm (Optional)

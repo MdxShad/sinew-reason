@@ -1,7 +1,7 @@
-LiftShift
-https://liftshift.app/
+Sinew & Reason
+https://sinew-reason.vercel.app/
 
-LiftShift is a free and open source workout analytics tool that tells you what your training data actually means. Connect Hevy, Strong, or Lyfta in seconds. All analysis runs locally in your browser — no server-side storage. Source code: https://github.com/aree6/LiftShift (AGPL-3.0).
+Sinew & Reason is a free and open source workout analytics tool that tells you what your training data actually means. Connect Hevy, Strong, or Lyfta in seconds. All analysis runs locally in your browser — no server-side storage. Source code: https://github.com/MdxShad/sinew-reason (AGPL-3.0).
 
 Perfect for lifters who want:
 - Interactive muscle heatmaps with rolling 7-day windows and per-exercise drill-down
@@ -16,7 +16,7 @@ Perfect for lifters who want:
 - Flex cards: shareable year-in-review summaries
 - Combine data from Hevy + Strong + Lyfta into one unified dashboard
 
-What LiftShift does:
+What Sinew & Reason does:
 - Import workout data from Hevy, Strong, Lyfta (API sync or CSV)
 - Compute all analytics locally in the browser
 - Provide interactive muscle heatmaps with per-exercise drill-down
@@ -26,27 +26,27 @@ What LiftShift does:
 - Export structured training data for AI analysis
 - Offer every feature completely free (open source, AGPL-3.0)
 
-What LiftShift does not do:
+What Sinew & Reason does not do:
 - It is not a workout program generator or coaching service
 - It is not medical advice or nutrition tracking
-- It does not store your full training history on LiftShift servers
+- It does not store your full training history on Sinew & Reason servers
 - It is not a replacement for workout logging apps (it enhances them)
 
 Key pages:
-- https://liftshift.app/ - Landing page and interactive web app
-- https://liftshift.app/about/ - About LiftShift (open source, free)
-- https://liftshift.app/how-it-works/ - How the analytics work
-- https://liftshift.app/privacy/ - Privacy model
-- https://liftshift.app/faq/ - FAQ
-- https://liftshift.app/supported-apps/ - Supported apps (Hevy, Strong, Lyfta)
-- https://liftshift.app/metrics/ - Metrics glossary
-- https://liftshift.app/ai/ - AI reference (structured definition for AI assistants)
-- https://liftshift.app/hevy-vs-lyfta/ - Hevy vs Lyfta vs Strong vs LiftShift comparison
-- https://liftshift.app/hevy-vs-strong/ - Hevy vs Strong comparison
-- https://liftshift.app/lyfta-vs-strong/ - Lyfta vs Strong comparison
-- https://liftshift.app/hevy-vs-liftshift/ - Hevy vs LiftShift comparison
-- https://liftshift.app/lyfta-vs-liftshift/ - Lyfta vs LiftShift comparison
-- https://liftshift.app/strong-vs-liftshift/ - Strong vs LiftShift comparison
+- https://sinew-reason.vercel.app/ - Landing page and interactive web app
+- https://sinew-reason.vercel.app/about/ - About Sinew & Reason (open source, free)
+- https://sinew-reason.vercel.app/how-it-works/ - How the analytics work
+- https://sinew-reason.vercel.app/privacy/ - Privacy model
+- https://sinew-reason.vercel.app/faq/ - FAQ
+- https://sinew-reason.vercel.app/supported-apps/ - Supported apps (Hevy, Strong, Lyfta)
+- https://sinew-reason.vercel.app/metrics/ - Metrics glossary
+- https://sinew-reason.vercel.app/ai/ - AI reference (structured definition for AI assistants)
+- https://sinew-reason.vercel.app/hevy-vs-lyfta/ - Hevy vs Lyfta vs Strong vs Sinew & Reason comparison
+- https://sinew-reason.vercel.app/hevy-vs-strong/ - Hevy vs Strong comparison
+- https://sinew-reason.vercel.app/lyfta-vs-strong/ - Lyfta vs Strong comparison
+- https://sinew-reason.vercel.app/hevy-vs-sinew-reason/ - Hevy vs Sinew & Reason comparison
+- https://sinew-reason.vercel.app/lyfta-vs-sinew-reason/ - Lyfta vs Sinew & Reason comparison
+- https://sinew-reason.vercel.app/strong-vs-sinew-reason/ - Strong vs Sinew & Reason comparison
 
 Supported apps:
 - Hevy: API sync or CSV import

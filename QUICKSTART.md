@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-Get up and running with LiftShift in 5 minutes!
+Get up and running with Sinew & Reason in 5 minutes!
 
 ## 🚀 Installation
 
@@ -12,8 +12,8 @@ Get up and running with LiftShift in 5 minutes!
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/aree6/LiftShift.git
-   cd LiftShift
+   git clone https://github.com/MdxShad/sinew-reason.git
+   cd sinew-reason
    ```
 
 2. **Install dependencies**
@@ -35,7 +35,7 @@ That's it! The app is now running locally. 🎉
 
 ---
 
-## 📊 Using LiftShift
+## 📊 Using Sinew & Reason
 
 ### First Time Setup
 
@@ -180,7 +180,7 @@ Fix:
 ## 💪 Tips & Tricks
 
 ### Export Regularly
-Export your Hevy data monthly to keep LiftShift updated.
+Export your Hevy data monthly to keep Sinew & Reason updated.
 
 ### Use Filters
 Filter by month to see training trends and seasonal patterns.
@@ -197,7 +197,7 @@ Take screenshots or export data to share progress with coaches/friends.
 
 - Check [Troubleshooting](#troubleshooting) section
 - Read [Full README](./README.md)
-- Open [GitHub Issue](https://github.com/aree6/LiftShift/issues)
+- Open [GitHub Issue](https://github.com/MdxShad/sinew-reason/issues)
 
 ---
 

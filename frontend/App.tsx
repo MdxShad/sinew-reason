@@ -29,7 +29,7 @@ import { calculatePRInsights } from './utils/analysis/insights';
 import { createFingerprintMatcher } from './utils/exercise/exerciseFingerprint';
 import { resolveDarkBgByMode, resolveLightBg } from './src/assets/images/misc/bgConfig';
 
-const CHUNK_RELOAD_KEY = 'liftshift_chunk_reload_once';
+const CHUNK_RELOAD_KEY = 'sinew_reason_chunk_reload_once';
 
 const CHUNK_LOAD_ERROR_PATTERNS = [
   'dynamically imported module',

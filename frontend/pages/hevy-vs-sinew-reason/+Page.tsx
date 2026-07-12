@@ -4,7 +4,7 @@ import React, { useEffect } from 'react';
 
 function Page() {
   useEffect(() => {
-    window.location.replace('https://liftshift.app/hevy-vs-lyfta/');
+    window.location.replace('https://sinew-reason.vercel.app/hevy-vs-lyfta/');
   }, []);
 
   return (

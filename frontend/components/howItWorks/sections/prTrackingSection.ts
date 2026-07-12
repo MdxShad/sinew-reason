@@ -8,7 +8,7 @@ export const PR_TRACKING_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'A PR in LiftShift means a new all-time best for an exercise based on your logged sets. LiftShift tracks three kinds of PRs and several PR-related signals.',
+        'A PR in Sinew & Reason means a new all-time best for an exercise based on your logged sets. Sinew & Reason tracks three kinds of PRs and several PR-related signals.',
     },
     {
       type: 'callout',
@@ -27,7 +27,7 @@ export const PR_TRACKING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'A Gold PR is a true all-time best. LiftShift tracks three types per exercise: weight PR (heaviest weight lifted in a single set), 1RM PR (highest estimated one-rep max using the Epley formula), and volume PR (highest weight x reps in a single set).',
+            'A Gold PR is a true all-time best. Sinew & Reason tracks three types per exercise: weight PR (heaviest weight lifted in a single set), 1RM PR (highest estimated one-rep max using the Epley formula), and volume PR (highest weight x reps in a single set).',
         },
         {
           type: 'p',
@@ -56,7 +56,7 @@ export const PR_TRACKING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'A premature PR is a big jump that you couldn\'t sustain. LiftShift detects this when a PR spike (> 2% improvement for weighted, > +1 rep for bodyweight) is followed by sessions that consistently fall short of that new benchmark.',
+            'A premature PR is a big jump that you couldn\'t sustain. Sinew & Reason detects this when a PR spike (> 2% improvement for weighted, > +1 rep for bodyweight) is followed by sessions that consistently fall short of that new benchmark.',
         },
         {
           type: 'p',
@@ -92,7 +92,7 @@ export const PR_TRACKING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift calculates how many Gold PRs you hit per week (on average) over the last 30 days. This gives you a quick "PR momentum" read on the dashboard. ~0.5/week means you hit a PR every 2 weeks. ~2/week means you\'re on a roll.',
+            'Sinew & Reason calculates how many Gold PRs you hit per week (on average) over the last 30 days. This gives you a quick "PR momentum" read on the dashboard. ~0.5/week means you hit a PR every 2 weeks. ~2/week means you\'re on a roll.',
         },
       ],
     },

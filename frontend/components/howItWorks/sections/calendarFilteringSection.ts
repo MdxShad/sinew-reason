@@ -8,7 +8,7 @@ export const CALENDAR_FILTERING_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'This is one of LiftShift\'s most powerful features. Pick any date range — a single day, a week, a month, a year, or multiple custom ranges — and every chart, every metric, every insight recalculates for just that window.',
+        'This is one of Sinew & Reason\'s most powerful features. Pick any date range — a single day, a week, a month, a year, or multiple custom ranges — and every chart, every metric, every insight recalculates for just that window.',
     },
   ],
   children: [

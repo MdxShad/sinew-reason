@@ -7,10 +7,11 @@ export function CommonHead() {
 
   return (
     <>
+      <link rel="icon" href={withBase('UI/logo.svg')} type="image/svg+xml" />
       <link rel="icon" href={withBase('favicon.ico')} />
       <link rel="icon" href={withBase('favicon.png')} type="image/png" sizes="48x48" />
       <link rel="shortcut icon" href={withBase('favicon.ico')} />
-      <link rel="apple-touch-icon" href={withBase('UI/logo.png')} sizes="180x180" />
+      <link rel="apple-touch-icon" href={withBase('UI/logo.svg')} sizes="180x180" />
 
       <script dangerouslySetInnerHTML={{
         __html: `

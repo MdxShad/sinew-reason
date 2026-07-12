@@ -9,8 +9,8 @@ const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'DefinedTerm',
   'name': 'Training Volume',
-  'description': 'In LiftShift, volume refers to the amount of work performed, derived from logged sets as weight multiplied by reps.',
-  'inDefinedTermSet': { '@type': 'DefinedTermSet', 'name': 'LiftShift Metrics Glossary' },
+  'description': 'In Sinew & Reason, volume refers to the amount of work performed, derived from logged sets as weight multiplied by reps.',
+  'inDefinedTermSet': { '@type': 'DefinedTermSet', 'name': 'Sinew & Reason Metrics Glossary' },
 });
 
 function Head() {

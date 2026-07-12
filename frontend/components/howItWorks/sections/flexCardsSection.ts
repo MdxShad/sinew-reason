@@ -8,7 +8,7 @@ export const FLEX_CARDS_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'The Flex View is a carousel of 8 beautifully designed cards showing your training highlights. They\'re built to be shareable — each card is a self-contained summary with the LiftShift watermark.',
+        'The Flex View is a carousel of 8 beautifully designed cards showing your training highlights. They\'re built to be shareable — each card is a self-contained summary with the Sinew & Reason watermark.',
     },
   ],
   children: [

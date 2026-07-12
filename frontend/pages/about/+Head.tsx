@@ -8,8 +8,8 @@ import config from './+config';
 const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'Organization', 'name': 'LiftShift', 'url': 'https://liftshift.app/', 'sameAs': ['https://github.com/aree6/LiftShift'] },
-    { '@type': 'WebApplication', 'name': 'LiftShift', 'url': 'https://liftshift.app/', 'applicationCategory': 'HealthApplication', 'operatingSystem': 'Web', 'isAccessibleForFree': true, 'license': 'https://github.com/aree6/LiftShift/blob/main/LICENSE' },
+    { '@type': 'Organization', 'name': 'Sinew & Reason', 'url': 'https://sinew-reason.vercel.app/', 'sameAs': ['https://github.com/MdxShad/sinew-reason'] },
+    { '@type': 'WebApplication', 'name': 'Sinew & Reason', 'url': 'https://sinew-reason.vercel.app/', 'applicationCategory': 'HealthApplication', 'operatingSystem': 'Web', 'isAccessibleForFree': true, 'license': 'https://github.com/MdxShad/sinew-reason/blob/main/LICENSE' },
   ],
 });
 

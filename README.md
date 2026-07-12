@@ -1,11 +1,11 @@
 <table align="center">
   <tr>
     <td align="center" style="padding-right: 20px;">
-      <img src="frontend/public/UI/logo.svg" alt="LiftShift Logo" width="200" height="200" />
+      <img src="frontend/public/UI/logo.svg" alt="Sinew & Reason Logo" width="200" height="200" />
     </td>
     <td align="center">
-      <a href="https://www.star-history.com/#aree6/LiftShift&type=date&legend=top-left&theme=dark">
-        <img src="https://api.star-history.com/svg?repos=aree6/LiftShift&type=date&legend=top-left&theme=dark" alt="Star History Chart" width="500" />
+      <a href="https://www.star-history.com/#MdxShad/sinew-reason&type=date&legend=top-left&theme=dark">
+        <img src="https://api.star-history.com/svg?repos=MdxShad/sinew-reason&type=date&legend=top-left&theme=dark" alt="Star History Chart" width="500" />
       </a>
     </td>
   </tr>
@@ -15,7 +15,7 @@
 
 ## Official Website
 
-https://liftshift.app
+https://sinew-reason.vercel.app
 
 
 ## UI Screenshots
@@ -46,23 +46,25 @@ https://liftshift.app
 
 ## Official Deployment
 
-LiftShift has one canonical hosted instance:
+Sinew & Reason has one canonical hosted instance:
 
-- **Canonical domain:** https://liftshift.app
+- **Canonical domain:** https://sinew-reason.vercel.app
 
 Deployments on any other domain are **unofficial**. Unofficial deployments may be modified and may not follow the same security practices. Do not assume an unofficial deployment is trustworthy with any credentials.
 
 
-## Attribution Requirement
+## Attribution & License
 
-Public deployments must include visible attribution to the upstream project.
+Sinew & Reason is a modified and rebranded derivative of [LiftShift](https://github.com/aree6/LiftShift).
+The project remains distributed under the **AGPL-3.0-only** license.
 
-Minimum acceptable attribution:
+Public deployments must provide the Corresponding Source for the exact version running, as required by AGPL section 13.
 
-- **Link to official site:** https://liftshift.app
-- **Source link:** a publicly accessible link to the Corresponding Source for the exact version running
+Project links:
 
-Attribution must be reasonably discoverable during normal use (for example: footer, About modal, or Settings). Removing, hiding, or obscuring attribution is treated as non-compliance.
+- **Live site:** https://sinew-reason.vercel.app
+- **Source:** https://github.com/MdxShad/sinew-reason
+- **Upstream:** https://github.com/aree6/LiftShift
 
 
 ---
@@ -71,7 +73,7 @@ Attribution must be reasonably discoverable during normal use (for example: foot
 
 <div align="center">
   <img src="./frontend/public/images/steps/Step1.avif" alt="Export data from Hevy app" width="200" />
-  <img src="./frontend/public/images/steps/Step2.avif" alt="Upload CSV to LiftShift" width="200" />
+  <img src="./frontend/public/images/steps/Step2.avif" alt="Upload CSV to Sinew & Reason" width="200" />
   <img src="./frontend/public/images/steps/Step3.avif" alt="Explore analytics dashboard" width="200" />
   <img src="./frontend/public/images/steps/Step4.avif" alt="Get real-time feedback and filter data" width="200" />
 </div>
@@ -98,7 +100,7 @@ Do the following:
 
 1. Switch your Hevy app language to **English**
 2. Export your workout CSV again
-3. Re-upload it to LiftShift
+3. Re-upload it to Sinew & Reason
 
 <div align="center">
   <img src="./frontend/public/images/steps/step5.avif" alt="Set Hevy export language to English" width="260" />
@@ -129,8 +131,8 @@ Do the following:
 This is intended for local development and contributor workflows. It is not a production deployment guide.
 
 ```bash
-git clone https://github.com/aree6/LiftShift.git
-cd LiftShift
+git clone https://github.com/MdxShad/sinew-reason.git
+cd sinew-reason
 npm install
 npm run dev
 
@@ -140,8 +142,8 @@ npm run dev
 
 ## Maintainer
 
-- **GitHub repo**: https://github.com/aree6/LiftShift
-- **GitHub profile**: https://github.com/aree6
+- **GitHub repo**: https://github.com/MdxShad/sinew-reason
+- **GitHub profile**: https://github.com/MdxShad
 - **Email**: mohammadar336@gmail.com
 
 ---
@@ -150,13 +152,13 @@ npm run dev
 
 If you find this project helpful, you can support it here:
 
-- **Buy Me a Coffee**: https://www.buymeacoffee.com/aree6
-- **Ko-fi**: https://ko-fi.com/aree6
+- **Buy Me a Coffee**: https://www.buymeacoffee.com/MdxShad
+- **Ko-fi**: https://ko-fi.com/MdxShad
 
 ---
 
 ## Security Notice
 
-- The only official deployment is https://liftshift.app.
+- The only official deployment is https://sinew-reason.vercel.app.
 - Any other domain is unofficial. Do not enter credentials into an unofficial deployment.
-- LiftShift stores sync credentials locally in your browser (auth tokens, API keys, and login inputs). Passwords are encrypted at rest when the browser supports WebCrypto + IndexedDB.
+- Sinew & Reason stores sync credentials locally in your browser (auth tokens, API keys, and login inputs). Passwords are encrypted at rest when the browser supports WebCrypto + IndexedDB.

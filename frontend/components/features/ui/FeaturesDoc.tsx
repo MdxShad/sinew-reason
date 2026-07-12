@@ -7,7 +7,7 @@ const featureGroups = [
   {
     group: 'Training insights',
     image: '/images/misc/weeklyset.avif',
-    alt: 'LiftShift interactive muscle heatmap with exercise drill-down and volume zone scoring',
+    alt: 'Sinew & Reason interactive muscle heatmap with exercise drill-down and volume zone scoring',
     items: [
       'Interactive muscle heatmaps, click any muscle to see contributing exercises, with rolling 7-day windows and volume zone scoring.',
       'GitHub-style yearly consistency heatmap with streaks, consistency scores, and workout day highlights.',
@@ -18,7 +18,7 @@ const featureGroups = [
   {
     group: 'Progress tracking',
     image: '/images/misc/plateau.avif',
-    alt: 'LiftShift exercise status labels: Getting stronger, Plateauing, or Taking a dip',
+    alt: 'Sinew & Reason exercise status labels: Getting stronger, Plateauing, or Taking a dip',
     items: [
       'Smart PR tracking, all-time bests, 2-month bests, premature PR detection, and PR drought alerts.',
       'Exercise status labels, Getting stronger, Plateauing, or Taking a dip, with confidence levels.',
@@ -28,7 +28,7 @@ const featureGroups = [
   {
     group: 'Coaching feedback',
     image: '/images/misc/setbyset.avif',
-    alt: 'LiftShift set-by-set coaching feedback on every set in a workout',
+    alt: 'Sinew & Reason set-by-set coaching feedback on every set in a workout',
     items: [
       'Set-by-set analysis, 19 scenarios with badges, tooltips, and improvement suggestions.',
       'AI-ready export, one-click structured data export with built-in analysis modules (junk volume audit, structural balance, joint health, and more).',
@@ -38,7 +38,7 @@ const featureGroups = [
   {
     group: 'Data tools',
     image: '/images/misc/calender.avif',
-    alt: 'LiftShift calendar filtering with date range selection',
+    alt: 'Sinew & Reason calendar filtering with date range selection',
     items: [
       'Calendar filtering, pick any date range and all metrics recalculate for just that window.',
       'Combine data from Hevy, Strong, and Lyfta into one unified dashboard.',
@@ -62,7 +62,7 @@ export const FeaturesDoc: React.FC<Props> = ({ className = '', showTitle = true 
         <div>
           <h1 className={`text-2xl sm:text-3xl font-bold tracking-tight ${isLight ? 'text-slate-900' : 'text-white'}`}>Features</h1>
           <p className={`mt-2 ${isLight ? 'text-slate-600' : 'text-slate-300'}`}>
-            Everything LiftShift can do with your workout data. Connect Hevy, Strong, or Lyfta in seconds.
+            Everything Sinew & Reason can do with your workout data. Connect Hevy, Strong, or Lyfta in seconds.
           </p>
         </div>
       ) : null}

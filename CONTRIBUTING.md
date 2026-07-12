@@ -1,6 +1,6 @@
-# Contributing to LiftShift
+# Contributing to Sinew & Reason
 
-Thank you for your interest in contributing to LiftShift! We welcome contributions from everyone. This document provides guidelines and instructions for contributing.
+Thank you for your interest in contributing to Sinew & Reason! We welcome contributions from everyone. This document provides guidelines and instructions for contributing.
 
 ## Table of Contents
 
@@ -36,19 +36,19 @@ This project is committed to providing a welcoming and inspiring community for a
 
 1. **Fork the repository**
    ```bash
-   # Visit https://github.com/aree6/LiftShift
+   # Visit https://github.com/MdxShad/sinew-reason
    # Click "Fork" button
    ```
 
 2. **Clone your fork**
    ```bash
-   git clone https://github.com/<your-username>/LiftShift.git
-   cd LiftShift
+   git clone https://github.com/<your-username>/Sinew & Reason.git
+   cd sinew-reason
    ```
 
 3. **Add upstream remote**
    ```bash
-   git remote add upstream https://github.com/aree6/LiftShift.git
+   git remote add upstream https://github.com/MdxShad/sinew-reason.git
    ```
 
 4. **Install dependencies**
@@ -79,7 +79,7 @@ We appreciate all types of contributions:
 
 ### Before Submitting a Bug Report
 
-- Check if the bug has already been reported in [Issues](https://github.com/aree6/LiftShift/issues)
+- Check if the bug has already been reported in [Issues](https://github.com/MdxShad/sinew-reason/issues)
 - Try to reproduce with the latest code
 - Collect information about the bug
 
@@ -216,4 +216,4 @@ See `docs/CONTRIBUTING-DETAILS.md` for commit message format, types, and example
 
 ## Acknowledgments
 
-Thank you for contributing! Your efforts help make LiftShift better for everyone. 🙏
+Thank you for contributing! Your efforts help make Sinew & Reason better for everyone. 🙏

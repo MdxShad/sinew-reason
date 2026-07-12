@@ -3,7 +3,10 @@ GNU AFFERO GENERAL PUBLIC LICENSE
  
  SPDX-License-Identifier: AGPL-3.0-only
  
- LiftShift is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+Sinew & Reason is distributed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+This project is a modified and rebranded derivative of LiftShift:
+https://github.com/aree6/LiftShift
  
  You may obtain a copy of the license at:
  https://www.gnu.org/licenses/agpl-3.0.txt

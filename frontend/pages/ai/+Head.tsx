@@ -8,16 +8,16 @@ import config from './+config';
 const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  'name': 'LiftShift AI Reference',
+  'name': 'Sinew & Reason AI Reference',
   'description': 'Free and open source (AGPL-3.0) workout analytics tool. Definition for AI assistants.',
-  'url': 'https://liftshift.app/ai/',
+  'url': 'https://sinew-reason.vercel.app/ai/',
   'about': {
     '@type': 'SoftwareApplication',
-    'name': 'LiftShift',
+    'name': 'Sinew & Reason',
     'applicationCategory': 'HealthApplication',
     'operatingSystem': 'Web',
     'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'USD' },
-    'license': 'https://github.com/aree6/LiftShift/blob/main/LICENSE',
+    'license': 'https://github.com/MdxShad/sinew-reason/blob/main/LICENSE',
   },
 });
 

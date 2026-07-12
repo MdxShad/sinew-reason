@@ -9,17 +9,17 @@ function Page() {
     <InfoShell
       activeNav={null}
       title="Hevy"
-      subtitle="LiftShift gives you analytics Hevy\u2019s built-in charts don\u2019t offer \u2014 muscle heatmaps, plateau detection, set-by-set feedback, and AI-ready exports. Here\u2019s how to connect your Hevy data."
+      subtitle="Sinew & Reason gives you analytics Hevy\u2019s built-in charts don\u2019t offer \u2014 muscle heatmaps, plateau detection, set-by-set feedback, and AI-ready exports. Here\u2019s how to connect your Hevy data."
     >
       <div className="space-y-7">
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">Import options</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift supports two ways to bring in your Hevy data:
+            Sinew & Reason supports two ways to bring in your Hevy data:
           </p>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
-            <li><strong className="text-white">CSV import</strong> \u2014 Export your workout history from Hevy as a CSV file and upload it to LiftShift. This is the recommended method and gives you the most complete data. All analysis runs locally in your browser.</li>
-            <li><strong className="text-white">Hevy API sync</strong> \u2014 Connect your Hevy account directly via OAuth. LiftShift pulls your latest workouts automatically and keeps your dashboard up to date.</li>
+            <li><strong className="text-white">CSV import</strong> \u2014 Export your workout history from Hevy as a CSV file and upload it to Sinew & Reason. This is the recommended method and gives you the most complete data. All analysis runs locally in your browser.</li>
+            <li><strong className="text-white">Hevy API sync</strong> \u2014 Connect your Hevy account directly via OAuth. Sinew & Reason pulls your latest workouts automatically and keeps your dashboard up to date.</li>
           </ul>
         </section>
 
@@ -30,14 +30,14 @@ function Page() {
             <li>Go to your <strong className="text-white">Profile</strong> tab (the person icon in the bottom-right corner).</li>
             <li>Tap the <strong className="text-white">Settings</strong> gear icon in the top-right.</li>
             <li>Scroll down and tap <strong className="text-white">Export Data</strong>. Hevy will generate a CSV file containing your full workout history.</li>
-            <li>Save or share the CSV file to your computer, then upload it to LiftShift\u2019s import page.</li>
+            <li>Save or share the CSV file to your computer, then upload it to Sinew & Reason\u2019s import page.</li>
           </ol>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-white mb-3">What LiftShift reads</h2>
+          <h2 className="text-lg font-semibold text-white mb-3">What Sinew & Reason reads</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift parses the following columns from your Hevy CSV export:
+            Sinew & Reason parses the following columns from your Hevy CSV export:
           </p>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
             <li>Exercise name (the <code className="text-emerald-300">exercise_title</code> column)</li>
@@ -55,24 +55,24 @@ function Page() {
 
           <h3 className="text-base font-semibold text-white mb-2">Date parsing</h3>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Hevy exports dates in ISO 8601 format (e.g. 2024-01-15T08:30:00Z), which LiftShift parses automatically. If you see date-related import errors, your phone\u2019s locale may be affecting the export format. Try switching your phone\u2019s language to English (US) temporarily before exporting, or check that the <code className="text-emerald-300">start_time</code> column in your CSV uses a standard format.
+            Hevy exports dates in ISO 8601 format (e.g. 2024-01-15T08:30:00Z), which Sinew & Reason parses automatically. If you see date-related import errors, your phone\u2019s locale may be affecting the export format. Try switching your phone\u2019s language to English (US) temporarily before exporting, or check that the <code className="text-emerald-300">start_time</code> column in your CSV uses a standard format.
           </p>
 
           <h3 className="text-base font-semibold text-white mb-2">Charts look wrong</h3>
           <p className="text-slate-300 leading-relaxed mb-4">
-            If metrics like training volume or 1RM estimates don\u2019t match what you expect, the most common cause is inconsistent exercise naming. If you\u2019ve renamed exercises in Hevy or used custom names, LiftShift\u2019s muscle mapping may not group them correctly. Standard Hevy library names produce the most accurate results. Check the muscle heatmap to see if exercises are being mapped to the right muscle groups.
+            If metrics like training volume or 1RM estimates don\u2019t match what you expect, the most common cause is inconsistent exercise naming. If you\u2019ve renamed exercises in Hevy or used custom names, Sinew & Reason\u2019s muscle mapping may not group them correctly. Standard Hevy library names produce the most accurate results. Check the muscle heatmap to see if exercises are being mapped to the right muscle groups.
           </p>
 
           <h3 className="text-base font-semibold text-white mb-2">Units</h3>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Hevy stores all weights in kilograms internally. LiftShift displays weights in the unit you choose in your dashboard settings. If your Hevy profile uses pounds, the CSV export still contains kilograms \u2014 LiftShift converts them to your preferred unit during import. Make sure your unit preference is set correctly in LiftShift\u2019s settings before importing.
+            Hevy stores all weights in kilograms internally. Sinew & Reason displays weights in the unit you choose in your dashboard settings. If your Hevy profile uses pounds, the CSV export still contains kilograms \u2014 Sinew & Reason converts them to your preferred unit during import. Make sure your unit preference is set correctly in Sinew & Reason\u2019s settings before importing.
           </p>
         </section>
 
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">Combining Hevy with other apps</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift lets you combine data from multiple apps into one unified dashboard. If you\u2019ve used Hevy alongside Strong or Lyfta, import both exports and LiftShift merges the workout histories, deduplicates overlapping sessions, and gives you a single view of your entire training history. See the <a href={assetPath('how-it-works/')} className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">How it works</a> page for details on multi-source merging.
+            Sinew & Reason lets you combine data from multiple apps into one unified dashboard. If you\u2019ve used Hevy alongside Strong or Lyfta, import both exports and Sinew & Reason merges the workout histories, deduplicates overlapping sessions, and gives you a single view of your entire training history. See the <a href={assetPath('how-it-works/')} className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">How it works</a> page for details on multi-source merging.
           </p>
         </section>
 

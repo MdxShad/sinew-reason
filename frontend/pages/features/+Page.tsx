@@ -9,7 +9,7 @@ function Page() {
     <InfoShell
       activeNav="features"
       title="Features"
-      subtitle="Everything LiftShift can do with your workout data. Connect Hevy, Strong, or Lyfta in seconds."
+      subtitle="Everything Sinew & Reason can do with your workout data. Connect Hevy, Strong, or Lyfta in seconds."
     >
       <FeaturesDoc showTitle={false} />
     </InfoShell>

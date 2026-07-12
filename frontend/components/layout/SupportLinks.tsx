@@ -38,7 +38,7 @@ export const SupportLinks: React.FC<{
       {showPrimary && (
         <div className={primaryContainerClass}>
           <a
-            href="https://github.com/aree6/LiftShift"
+            href="https://github.com/MdxShad/sinew-reason"
             target="_blank"
             rel="noopener noreferrer"
             onClick={(e) => {
@@ -46,7 +46,7 @@ export const SupportLinks: React.FC<{
                 return;
               }
               e.preventDefault();
-              window.open('https://github.com/aree6/LiftShift', '_blank', 'noopener,noreferrer');
+              window.open('https://github.com/MdxShad/sinew-reason', '_blank', 'noopener,noreferrer');
             }}
             onMouseDown={(e) => {
               if (e.button === 1) {
@@ -60,7 +60,7 @@ export const SupportLinks: React.FC<{
           </a>
 
           <a
-            href="https://www.buymeacoffee.com/aree6"
+            href="https://www.buymeacoffee.com/MdxShad"
             target="_blank"
             rel="noopener noreferrer"
             onClick={(e) => {
@@ -68,7 +68,7 @@ export const SupportLinks: React.FC<{
                 return;
               }
               e.preventDefault();
-              window.open('https://www.buymeacoffee.com/aree6', '_blank', 'noopener,noreferrer');
+              window.open('https://www.buymeacoffee.com/MdxShad', '_blank', 'noopener,noreferrer');
             }}
             onMouseDown={(e) => {
               if (e.button === 1) {

@@ -8,7 +8,7 @@ const sections = [
   {
     title: '1. Muscle heatmaps: see your training balance',
     image: '/images/misc/weeklyset.avif',
-    alt: 'LiftShift interactive muscle heatmap with volume zone scoring',
+    alt: 'Sinew & Reason interactive muscle heatmap with volume zone scoring',
     content: (
       <>
         <p className="text-slate-300 leading-relaxed mb-4">
@@ -26,7 +26,7 @@ const sections = [
   {
     title: '2. Exercise status: know if you&rsquo;re improving',
     image: '/images/misc/plateau.avif',
-    alt: 'LiftShift exercise status: Getting stronger, Plateauing, Taking a dip',
+    alt: 'Sinew & Reason exercise status: Getting stronger, Plateauing, Taking a dip',
     content: (
       <>
         <p className="text-slate-300 leading-relaxed mb-4">
@@ -47,11 +47,11 @@ const sections = [
   {
     title: '3. Set-by-set feedback: learn from every lift',
     image: '/images/misc/setbyset.avif',
-    alt: 'LiftShift set-by-set coaching feedback analyzing each set',
+    alt: 'Sinew & Reason set-by-set coaching feedback analyzing each set',
     content: (
       <>
         <p className="text-slate-300 leading-relaxed mb-4">
-          This is the feature beginners find most useful. Open any past workout and LiftShift analyzes each set relative to the previous one across <strong>19 scenarios</strong>:
+          This is the feature beginners find most useful. Open any past workout and Sinew & Reason analyzes each set relative to the previous one across <strong>19 scenarios</strong>:
         </p>
         <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed mb-4">
           <li><strong>Same weight, reps increased</strong> — &ldquo;Found More&rdquo; or &ldquo;Building Momentum&rdquo;</li>
@@ -68,11 +68,11 @@ const sections = [
   {
     title: '4. Smart PR tracking: more than all-time bests',
     image: '/images/misc/plateau.avif',
-    alt: 'LiftShift PR tracking dashboard',
+    alt: 'Sinew & Reason PR tracking dashboard',
     content: (
       <>
         <p className="text-slate-300 leading-relaxed mb-4">
-          LiftShift tracks three kinds of PRs per exercise:
+          Sinew & Reason tracks three kinds of PRs per exercise:
         </p>
         <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed mb-4">
           <li><strong>Gold PRs</strong> — True all-time bests for weight, 1RM estimate, and volume.</li>
@@ -88,11 +88,11 @@ const sections = [
   {
     title: '5. AI-ready export: ask your own questions',
     image: '/images/misc/AI.avif',
-    alt: 'LiftShift AI analysis prompt generator',
+    alt: 'Sinew & Reason AI analysis prompt generator',
     content: (
       <>
         <p className="text-slate-300 leading-relaxed mb-4">
-          LiftShift can export your full training history in a structured format designed for AI analysis. You pick a timeframe (last session, 1/3/6 months, or all data), optionally select analysis modules (junk volume audit, structural balance, joint health check, intensity drift, etc.), and it generates a prompt + clipboard-ready data. Paste into any AI and ask anything.
+          Sinew & Reason can export your full training history in a structured format designed for AI analysis. You pick a timeframe (last session, 1/3/6 months, or all data), optionally select analysis modules (junk volume audit, structural balance, joint health check, intensity drift, etc.), and it generates a prompt + clipboard-ready data. Paste into any AI and ask anything.
         </p>
         <p className="text-slate-300 leading-relaxed mb-4">
           The built-in modules cover: comprehensive audit, redundancy check, junk volume audit, intensity drift, structural balance, fatigue correlation, joint health, and unilateral balance. Or write your own custom prompt.
@@ -103,7 +103,7 @@ const sections = [
   {
     title: '6. Calendar filtering: zoom into any block',
     image: '/images/misc/calender.avif',
-    alt: 'LiftShift calendar filtering with date range selection',
+    alt: 'Sinew & Reason calendar filtering with date range selection',
     content: (
       <p className="text-slate-300 leading-relaxed mb-4">
         This is simple but powerful. Pick any date range, a single day, a week, a month, a year, or multiple custom ranges, and <strong>every chart, every metric, every insight recalculates</strong> for just that window. Compare your 2025 training against 2024 in seconds. Isolate a specific training block and see what changed.
@@ -113,7 +113,7 @@ const sections = [
   {
     title: '7. Consistency heatmap &amp; Flex cards',
     image: '/images/misc/hypertrophy.avif',
-    alt: 'LiftShift hypertrophy scatter plot and consistency metrics',
+    alt: 'Sinew & Reason hypertrophy scatter plot and consistency metrics',
     content: (
       <>
         <p className="text-slate-300 leading-relaxed mb-4">
@@ -139,7 +139,7 @@ function Page() {
   return (
     <InfoShell
       title="How to read your training data like a coach"
-      subtitle="Your workout app gives you numbers, sets, reps, weight, maybe a basic line chart. LiftShift turns those same numbers into answers you can actually act on. Here's how each feature works."
+      subtitle="Your workout app gives you numbers, sets, reps, weight, maybe a basic line chart. Sinew & Reason turns those same numbers into answers you can actually act on. Here's how each feature works."
       activeNav={null}
     >
       <div className="space-y-12">
@@ -165,7 +165,7 @@ function Page() {
         <div className="rounded-2xl border border-emerald-500/25 bg-emerald-500/10 p-4 mt-6">
           <h2 className="text-base font-semibold text-emerald-200 mb-2">Try it free</h2>
           <p className="text-slate-300 text-sm mb-3">Every feature above is completely free. No account required. All analysis runs in your browser.</p>
-          <a href={assetPath('/')} className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200 text-sm">Open LiftShift →</a>
+          <a href={assetPath('/')} className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200 text-sm">Open Sinew & Reason →</a>
         </div>
       </div>
     </InfoShell>

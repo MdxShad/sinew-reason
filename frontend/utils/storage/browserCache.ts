@@ -6,7 +6,7 @@ type CacheEntry<T> = {
 };
 
 const getCacheKey = (prefix: string, id: string, suffix?: string): string =>
-  suffix ? `liftshift:cache:${prefix}:${id}:${suffix}` : `liftshift:cache:${prefix}:${id}`;
+  suffix ? `sinew_reason:cache:${prefix}:${id}:${suffix}` : `sinew_reason:cache:${prefix}:${id}`;
 
 const getCached = <T>(key: string): T | null => {
   try {
@@ -48,7 +48,7 @@ const clearAllCache = (): void => {
   const keysToRemove: string[] = [];
   for (let i = 0; i < localStorage.length; i++) {
     const key = localStorage.key(i);
-    if (key?.startsWith('liftshift:cache:')) {
+    if (key?.startsWith('sinew_reason:cache:')) {
       keysToRemove.push(key);
     }
   }

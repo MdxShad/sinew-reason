@@ -8,7 +8,7 @@ export const PRIVACY_STORAGE_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'LiftShift is designed so you get analytics without giving up control of your data. The guiding principle: everything runs in your browser.',
+        'Sinew & Reason is designed so you get analytics without giving up control of your data. The guiding principle: everything runs in your browser.',
     },
     {
       type: 'ul',
@@ -25,7 +25,7 @@ export const PRIVACY_STORAGE_SECTION: HowItWorksSection = {
       tone: 'warning',
       title: 'Third-party data sources',
       text:
-        'If you use an API sync (Hevy, Lyfta), that third-party service has its own privacy and security model. LiftShift\'s privacy guarantee covers what LiftShift itself stores — which is nothing on any server.',
+        'If you use an API sync (Hevy, Lyfta), that third-party service has its own privacy and security model. Sinew & Reason\'s privacy guarantee covers what Sinew & Reason itself stores — which is nothing on any server.',
     },
   ],
 };
@@ -50,7 +50,7 @@ export const TROUBLESHOOTING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'If LiftShift says it "couldn\'t parse workout dates", your source app is likely using a non-English locale. Switch the exporting app to English, re-export, and import again.',
+            'If Sinew & Reason says it "couldn\'t parse workout dates", your source app is likely using a non-English locale. Switch the exporting app to English, re-export, and import again.',
         },
       ],
     },
@@ -62,7 +62,7 @@ export const TROUBLESHOOTING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'If your charts look wrong, check for inconsistent exercise names — "Bench Press" vs "Barbell Bench" vs "Flat Bench" will be treated as different exercises. LiftShift uses fuzzy matching, but significant variations may not be normalized. Standardize your naming in your logging app.',
+            'If your charts look wrong, check for inconsistent exercise names — "Bench Press" vs "Barbell Bench" vs "Flat Bench" will be treated as different exercises. Sinew & Reason uses fuzzy matching, but significant variations may not be normalized. Standardize your naming in your logging app.',
         },
       ],
     },
@@ -74,7 +74,7 @@ export const TROUBLESHOOTING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'An exercise must match a known exercise in LiftShift\'s asset database to show muscle emphasis. If your exercise name doesn\'t match (e.g., a very custom or unusual name), it won\'t appear on the body map. The exercise will still show in all other charts and analytics.',
+            'An exercise must match a known exercise in Sinew & Reason\'s asset database to show muscle emphasis. If your exercise name doesn\'t match (e.g., a very custom or unusual name), it won\'t appear on the body map. The exercise will still show in all other charts and analytics.',
         },
       ],
     },
@@ -86,7 +86,7 @@ export const TROUBLESHOOTING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'If weights are showing incorrectly (e.g., 100 kg bench press when you lift 100 lbs), check your import preferences. CSV files sometimes embed units in headers like "Weight (kg)" — LiftShift tries to detect this automatically. You can also manually select kg or lbs during import.',
+            'If weights are showing incorrectly (e.g., 100 kg bench press when you lift 100 lbs), check your import preferences. CSV files sometimes embed units in headers like "Weight (kg)" — Sinew & Reason tries to detect this automatically. You can also manually select kg or lbs during import.',
         },
       ],
     },
@@ -98,7 +98,7 @@ export const TROUBLESHOOTING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift filters out sets marked as warm-up (type "w" or containing "warmup"). If warm-ups are still appearing, check that your logging app marks them correctly. If your app doesn\'t support warm-up labels, all sets will be treated as working sets.',
+            'Sinew & Reason filters out sets marked as warm-up (type "w" or containing "warmup"). If warm-ups are still appearing, check that your logging app marks them correctly. If your app doesn\'t support warm-up labels, all sets will be treated as working sets.',
         },
       ],
     },
@@ -110,7 +110,7 @@ export const TROUBLESHOOTING_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Different apps define PRs differently. LiftShift uses best logged weight per exercise from working sets. If your app counts warm-ups as PRs or uses a different formula, Pro results will differ.',
+            'Different apps define PRs differently. Sinew & Reason uses best logged weight per exercise from working sets. If your app counts warm-ups as PRs or uses a different formula, Pro results will differ.',
         },
       ],
     },

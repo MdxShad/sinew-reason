@@ -2,7 +2,8 @@ import { getAnalyticsClientId } from './analyticsClientId';
 
 type AnalyticsProperties = Record<string, unknown>;
 
-const INIT_FLAG = '__liftshift_analytics_initialized';
+const INIT_FLAG = '__sinew_reason_analytics_initialized';
+const GA_LOADED_FLAG = '__sinew_reason_ga_loaded';
 
 type PosthogCapture = { event: string; properties?: AnalyticsProperties };
 type PosthogIdentify = { distinctId: string; properties?: Record<string, unknown> };
@@ -140,8 +141,8 @@ const ensureGtagLoaded = (measurementId: string) => {
     (window as any).dataLayer.push(arguments);
   };
 
-  if ((window as any).__liftshift_ga_loaded) return;
-  (window as any).__liftshift_ga_loaded = true;
+  if ((window as any)[GA_LOADED_FLAG]) return;
+  (window as any)[GA_LOADED_FLAG] = true;
 
   const script = document.createElement('script');
   script.async = true;
@@ -158,7 +159,7 @@ const ensureGtagLoaded = (measurementId: string) => {
 
 const getCommonProperties = (): AnalyticsProperties => {
   return {
-    app: 'LiftShift',
+    app: 'Sinew & Reason',
     client_id: getAnalyticsClientId(),
     env: import.meta.env.MODE ?? (import.meta.env.PROD ? 'production' : import.meta.env.DEV ? 'development' : 'unknown'),
   };

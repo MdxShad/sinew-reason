@@ -8,7 +8,7 @@ export const EXERCISE_ANALYSIS_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'Pick any exercise and LiftShift gives you a complete picture: strength trends, status labels, evidence badges, progress charts, and personalized commentary.',
+        'Pick any exercise and Sinew & Reason gives you a complete picture: strength trends, status labels, evidence badges, progress charts, and personalized commentary.',
     },
   ],
   children: [
@@ -20,7 +20,7 @@ export const EXERCISE_ANALYSIS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Every exercise gets a clear status based on its recent trend. LiftShift compares a recent window of sessions to the previous window and computes a directional strength change:',
+            'Every exercise gets a clear status based on its recent trend. Sinew & Reason compares a recent window of sessions to the previous window and computes a directional strength change:',
         },
         {
           type: 'ul',
@@ -51,7 +51,7 @@ export const EXERCISE_ANALYSIS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Training data is noisy — one great day doesn\'t mean you\'re progressing, and one bad day doesn\'t mean you\'re regressing. LiftShift can smooth trend lines using an exponential moving average so you see the bigger picture.',
+            'Training data is noisy — one great day doesn\'t mean you\'re progressing, and one bad day doesn\'t mean you\'re regressing. Sinew & Reason can smooth trend lines using an exponential moving average so you see the bigger picture.',
         },
         {
           type: 'p',

@@ -3,7 +3,7 @@ import { X } from 'lucide-react';
 import { assetPath } from '../../../constants';
 
 const BMC_IFRAME_URL =
-  'https://www.buymeacoffee.com/widget/page/aree6?description=Support+me+on+Buy+me+a+coffee%21&color=%2340DCA5';
+  'https://www.buymeacoffee.com/widget/page/MdxShad?description=Support+me+on+Buy+me+a+coffee%21&color=%2340DCA5';
 
 interface BuyMeACoffeeModalProps {
   isOpen: boolean;
@@ -48,12 +48,12 @@ export const BuyMeACoffeeModal: React.FC<BuyMeACoffeeModalProps> = ({ isOpen, on
             <div className="flex items-center justify-between px-4 py-3 border-b border-gray-200">
               <div className="flex items-center gap-2.5">
                 <img
-                  src={assetPath('/UI/logo.png')}
-                  alt="LiftShift"
+                  src={assetPath('/UI/logo.svg')}
+                  alt="Sinew & Reason"
                   className="w-7 h-7 rounded"
                 />
                 <span className="text-sm font-semibold text-gray-900">
-                  Support LiftShift&rsquo;s development.
+                  Support Sinew & Reason&rsquo;s development.
                 </span>
               </div>
               <button

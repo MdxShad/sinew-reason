@@ -8,7 +8,7 @@ export const PLATEAU_DETECTION_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'LiftShift doesn\'t just tell you you\'re stuck — it tells you exactly what to try next. Plateau detection compares your recent sessions to previous ones and categorizes the stall, then generates a specific, actionable suggestion.',
+        'Sinew & Reason doesn\'t just tell you you\'re stuck — it tells you exactly what to try next. Plateau detection compares your recent sessions to previous ones and categorizes the stall, then generates a specific, actionable suggestion.',
     },
   ],
   children: [
@@ -20,7 +20,7 @@ export const PLATEAU_DETECTION_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift analyzes each exercise\'s trend using a windowed comparison. A recent window of sessions is compared to the immediately preceding window. If the directional strength change is between -3% and +1%, the exercise is flagged as plateauing.',
+            'Sinew & Reason analyzes each exercise\'s trend using a windowed comparison. A recent window of sessions is compared to the immediately preceding window. If the directional strength change is between -3% and +1%, the exercise is flagged as plateauing.',
         },
         {
           type: 'p',
@@ -37,7 +37,7 @@ export const PLATEAU_DETECTION_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift distinguishes between two types of plateaus:',
+            'Sinew & Reason distinguishes between two types of plateaus:',
         },
         {
           type: 'ul',
@@ -56,7 +56,7 @@ export const PLATEAU_DETECTION_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'For static plateaus, LiftShift calculates a suggested next weight (current weight + one standard increment) and gives concrete advice like:',
+            'For static plateaus, Sinew & Reason calculates a suggested next weight (current weight + one standard increment) and gives concrete advice like:',
         },
         {
           type: 'ul',

@@ -8,7 +8,7 @@ export const ACTIVITY_CONSISTENCY_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'LiftShift tracks your training frequency and consistency to give you a clear picture of your habits.',
+        'Sinew & Reason tracks your training frequency and consistency to give you a clear picture of your habits.',
     },
   ],
   children: [

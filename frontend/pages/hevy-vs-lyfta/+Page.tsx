@@ -8,7 +8,7 @@ function Page() {
   return (
     <InfoShell
       title="Hevy vs Lyfta vs Strong &mdash; which workout tracker is right for you?"
-      subtitle="Hevy, Lyfta, and Strong are all excellent at logging workouts &mdash; but none of them tell you what your data actually means. Compare features, pricing, and complaints side-by-side, then see how LiftShift adds the analytics layer all three are missing."
+      subtitle="Hevy, Lyfta, and Strong are all excellent at logging workouts &mdash; but none of them tell you what your data actually means. Compare features, pricing, and complaints side-by-side, then see how Sinew & Reason adds the analytics layer all three are missing."
       activeNav={null}
     >
       <div className="space-y-10">
@@ -16,10 +16,10 @@ function Page() {
         {/* PICK ANY LOGGER CALLOUT */}
         <div className="rounded-2xl border border-emerald-500/25 bg-emerald-500/10 p-5">
           <p className="text-emerald-200 text-base font-semibold mb-1">
-            Your gym stack = the logger you enjoy + LiftShift.
+            Your gym stack = the logger you enjoy + Sinew & Reason.
           </p>
           <p className="text-slate-300 text-sm leading-relaxed">
-            Hevy, Lyfta, and Strong are all excellent at <em>logging</em> your workouts — sets, reps, weight, rest timers. They differ in exercise libraries, social features, and API access. Pick the one that fits your style. Then add LiftShift for the analytics layer none of them provide: muscle heatmaps, plateau detection, set-by-set feedback, AI export, and more. All three connect in under a minute.
+            Hevy, Lyfta, and Strong are all excellent at <em>logging</em> your workouts — sets, reps, weight, rest timers. They differ in exercise libraries, social features, and API access. Pick the one that fits your style. Then add Sinew & Reason for the analytics layer none of them provide: muscle heatmaps, plateau detection, set-by-set feedback, AI export, and more. All three connect in under a minute.
           </p>
         </div>
 
@@ -34,7 +34,7 @@ function Page() {
                   <th className="py-2 pr-4 text-white font-semibold">Hevy</th>
                   <th className="py-2 pr-4 text-white font-semibold">Lyfta</th>
                   <th className="py-2 pr-4 text-white font-semibold">Strong</th>
-                  <th className="py-2 text-emerald-300/90 font-semibold">LiftShift</th>
+                  <th className="py-2 text-emerald-300/90 font-semibold">Sinew & Reason</th>
                 </tr>
               </thead>
               <tbody>
@@ -92,7 +92,7 @@ function Page() {
                   <td className="py-2 pr-4 text-red-400/80">No</td>
                   <td className="py-2 pr-4 text-red-400/80">No</td>
                   <td className="py-2 pr-4 text-red-400/80">No</td>
-                  <td className="py-2 text-emerald-300/80">Switched from Strong to Hevy? Use both? LiftShift merges all history into one dashboard. Exercise names normalized, duplicates skipped, source labeled.</td>
+                  <td className="py-2 text-emerald-300/80">Switched from Strong to Hevy? Use both? Sinew & Reason merges all history into one dashboard. Exercise names normalized, duplicates skipped, source labeled.</td>
                 </tr>
                 <tr className="border-b border-white/5 bg-emerald-500/[0.04]">
                   <td className="py-2 pr-4"><span className="text-emerald-200">Runs locally, no account</span></td>
@@ -120,7 +120,7 @@ function Page() {
                   <td className="py-2 pr-4 text-sm"><span className="text-slate-400">"Prettiest UX and the best free tier in the category." &mdash; r/Hevy</span></td>
                   <td className="py-2 pr-4 text-sm"><span className="text-slate-400">"Crazy how much is available for free — 5,000+ exercises, unlimited routines." &mdash; App Store</span></td>
                   <td className="py-2 pr-4 text-sm"><span className="text-slate-400">"I've used nearly every logging app since the App Store launched. This is the best bar none." &mdash; App Store</span></td>
-                  <td className="py-2 text-sm"><span className="text-emerald-300/80">"Better analytics than Hevy premium. I bought Pro for the charts but even that doesn't do as good a job." &mdash; r/LiftShift</span></td>
+                  <td className="py-2 text-sm"><span className="text-emerald-300/80">"Better analytics than Hevy premium. I bought Pro for the charts but even that doesn't do as good a job." &mdash; r/Sinew & Reason</span></td>
                 </tr>
                 <tr>
                   <td className="py-2 pr-4">What users complain about</td>
@@ -139,7 +139,7 @@ function Page() {
           <h2 className="text-lg font-semibold text-white mb-3">When to choose Hevy</h2>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
             <li>You want the most polished workout logging experience with social features, exercise GIFs, and a large community.</li>
-            <li>You care about API access &mdash; Hevy&rsquo;s API lets LiftShift sync your data automatically without CSV files.</li>
+            <li>You care about API access &mdash; Hevy&rsquo;s API lets Sinew & Reason sync your data automatically without CSV files.</li>
             <li>You want the best support for programs, routines, and workout templates.</li>
             <li>You&rsquo;re on iOS and want Apple Watch support for logging.</li>
           </ul>
@@ -151,7 +151,7 @@ function Page() {
             <li>You want the largest exercise library &mdash; 5,000+ exercises with HD video demos and a clean, modern interface.</li>
             <li>You use RIR (reps in reserve) instead of RPE for intensity tracking.</li>
             <li>You like plan-based workout structures and want the newest, most actively developed option.</li>
-            <li>You want automatic API sync &mdash; Lyfta&rsquo;s API key lets LiftShift pull your data directly. CSV import is also available.</li>
+            <li>You want automatic API sync &mdash; Lyfta&rsquo;s API key lets Sinew & Reason pull your data directly. CSV import is also available.</li>
           </ul>
         </section>
 
@@ -161,23 +161,23 @@ function Page() {
             <li>You value pure speed and simplicity above everything else. Strong gets out of your way.</li>
             <li>You don&rsquo;t need social features, API access, or modern bells and whistles. Just logging.</li>
             <li>You want offline-first reliability. Strong works without internet and syncs cleanly later.</li>
-            <li>You&rsquo;re comfortable importing via CSV into LiftShift for analytics &mdash; Strong has no API.</li>
+            <li>You&rsquo;re comfortable importing via CSV into Sinew & Reason for analytics &mdash; Strong has no API.</li>
           </ul>
         </section>
 
         {/* HOW LIFTSHIFT FILLS THEM */}
         <section>
-          <h2 className="text-lg font-semibold text-white mb-3">Pick any logger. LiftShift fills the rest.</h2>
+          <h2 className="text-lg font-semibold text-white mb-3">Pick any logger. Sinew & Reason fills the rest.</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift is not a replacement for Hevy, Lyfta, or Strong. It&rsquo;s a free, open source analytics add-on that plugs into whichever logger you already use.
+            Sinew & Reason is not a replacement for Hevy, Lyfta, or Strong. It&rsquo;s a free, open source analytics add-on that plugs into whichever logger you already use.
           </p>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed mb-4">
             <li><strong className="text-white">Hevy</strong> &mdash; Connect via OAuth2 (credentials) or Pro API key. Automatic sync.</li>
             <li><strong className="text-white">Lyfta</strong> &mdash; Connect via API key. Automatic sync, pull your full workout history.</li>
-            <li><strong className="text-white">Strong</strong> &mdash; Upload a CSV export. LiftShift&rsquo;s parser handles all export variants automatically.</li>
+            <li><strong className="text-white">Strong</strong> &mdash; Upload a CSV export. Sinew & Reason&rsquo;s parser handles all export variants automatically.</li>
           </ul>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Switched apps over the years? LiftShift merges data from multiple sources into one dashboard. Exercise names are normalized across platforms, duplicates are detected and skipped, and every set is labeled so you know where it came from. Your entire training history, unified.
+            Switched apps over the years? Sinew & Reason merges data from multiple sources into one dashboard. Exercise names are normalized across platforms, duplicates are detected and skipped, and every set is labeled so you know where it came from. Your entire training history, unified.
           </p>
           <p className="text-slate-300 leading-relaxed mb-4">
             All processing runs in your browser. No account needed. Nothing stored on our servers. Free and open source under AGPL-3.0.
@@ -193,7 +193,7 @@ function Page() {
             Hevy, Lyfta, and Strong are all great workout loggers. The differences come down to exercise libraries, social features, API access, user experience, and how actively each is maintained. Pick the one that matches your training style.
           </p>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Then add LiftShift. It works with all three, fills the analytics gaps all three share, and gives you muscle heatmaps, plateau detection, set-by-set feedback, AI-ready exports, and more — no matter which logger you chose. Your logger handles the logging. LiftShift handles the thinking.
+            Then add Sinew & Reason. It works with all three, fills the analytics gaps all three share, and gives you muscle heatmaps, plateau detection, set-by-set feedback, AI-ready exports, and more — no matter which logger you chose. Your logger handles the logging. Sinew & Reason handles the thinking.
           </p>
         </section>
 

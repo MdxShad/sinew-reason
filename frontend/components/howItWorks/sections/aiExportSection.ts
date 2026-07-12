@@ -8,13 +8,13 @@ export const AI_EXPORT_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'LiftShift can export your full structured training data in a format designed for AI analysis. Pick a timeframe, optionally select analysis modules, then paste into any AI tool and ask your own questions.',
+        'Sinew & Reason can export your full structured training data in a format designed for AI analysis. Pick a timeframe, optionally select analysis modules, then paste into any AI tool and ask your own questions.',
     },
   ],
   cta: {
     text: 'Export your training data for AI analysis:',
     links: [
-      { label: 'Open LiftShift to export →', hrefPath: '/' },
+      { label: 'Open Sinew & Reason to export →', hrefPath: '/' },
     ],
   },
   children: [
@@ -72,7 +72,7 @@ export const AI_EXPORT_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'The export is generated in your browser. Nothing is sent to LiftShift servers. When you paste into an AI tool, you control what data is shared. See the Privacy section for more details.',
+            'The export is generated in your browser. Nothing is sent to Sinew & Reason servers. When you paste into an AI tool, you control what data is shared. See the Privacy section for more details.',
         },
       ],
     },

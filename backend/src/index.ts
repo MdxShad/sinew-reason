@@ -73,7 +73,7 @@ app.use(
       return cb(new Error('CORS blocked'), false);
     },
     methods: ['GET', 'POST', 'OPTIONS'],
-    allowedHeaders: ['content-type', 'authorization', 'x-liftshift-client-id'],
+    allowedHeaders: ['content-type', 'authorization', 'x-sinew-reason-client-id'],
     maxAge: 86400,
   })
 );
@@ -125,7 +125,7 @@ app.get('/ping', (req, res) => {
 });
 
 app.get('/', (req, res) => {
-  res.redirect(301, 'https://liftshift.app/');
+  res.redirect(301, 'https://sinew-reason.vercel.app/');
 });
 
 const posthogProxy = createPosthogProxy(posthogProxyPath);
@@ -165,7 +165,7 @@ app.use((err: unknown, _req: express.Request, res: express.Response, _next: expr
 });
 
 const server = app.listen(PORT, () => {
-  console.log(`🟢 LiftShift backend listening on :${PORT}`);
+  console.log(`🟢 Sinew & Reason backend listening on :${PORT}`);
 
   if (STARTUP_RECAPTCHA_WARMUP_ENABLED) {
     const warmupTimer = setTimeout(() => {

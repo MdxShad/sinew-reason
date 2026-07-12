@@ -30,7 +30,7 @@ const REVIEWS: ReviewData[] = [
   { src: assetPath('/carousel/10.avif'), label: 'cipherninjabyte: "This is outstanding.. it decoded my hevy app data and gave me nice suggestions."' },
   { src: assetPath('/carousel/14.avif'), label: 'JustOneNodeOfMany: "Excellent app, just what I have been waiting for and dreaming about, especially being able to see the exercise history easily. I love the way it throws up warnings re plateaus, etc. / Awesome app, thank you for developing."' },
   { src: assetPath('/carousel/1.avif'), label: 'WearyStatus3898: "keep it up man. Insane work. I loved the ui and also the theme."' },
-  { src: assetPath('/carousel/2.avif'), label: 'harshhat18: "Bro this shit is crazy!!!! Now off to spend my next hour analysing my workouts on liftshift"' },
+  { src: assetPath('/carousel/2.avif'), label: 'harshhat18: "Bro this shit is crazy!!!! Now off to spend my next hour analysing my workouts on sinew-reason"' },
   { src: assetPath('/carousel/5.avif'), label: 'marlon1310: "I just tried it for a minute. This is damn amazing OP!!! I bought Hevy premium at Black Friday sale for the advanced analytics but even that doesn\'t do a good of a job like this app does. / For someone obsessed with numbers, this is a blessing!!!! / Blessing you with a lot of gains!!"' },
   { src: assetPath('/carousel/8.avif'), label: 'Rasphy_2009: "This is so useful!! Thank you for your hard work. I\'m definitely going to use it a lot"' },
   { src: assetPath('/carousel/12.avif'), label: 'wakaokami: "A good initiative and a great way to visualize progress. 🙌 / I was just wondering how you\'re handling passwords for the login feature, and how you\'re ensuring user privacy. / I haven\'t had time to go through the code yet, but I\'d like to contribute as well."' },
@@ -551,9 +551,9 @@ export const ReviewsCarousel: React.FC<{ className?: string }> = ({
       {/* Header section */}
       <section
         className="mb-9"
-        aria-label="User reviews of LiftShift from Reddit"
+        aria-label="User reviews of Sinew & Reason from Reddit"
       >
-        <h2 className="sr-only">LiftShift reviews from Reddit users</h2>
+        <h2 className="sr-only">Sinew & Reason reviews from Reddit users</h2>
         <ul className="sr-only">
           {REVIEWS.map((review, i) => (
             <li key={i}>
@@ -578,7 +578,7 @@ export const ReviewsCarousel: React.FC<{ className?: string }> = ({
           <p
             className={`text-lg max-w-2xl mx-auto ${isLight ? 'text-slate-600' : 'text-slate-400'}`}
           >
-            See what the fitness community is saying about LiftShift on Reddit
+            See what the fitness community is saying about Sinew & Reason on Reddit
           </p>
         </div>
       </section>

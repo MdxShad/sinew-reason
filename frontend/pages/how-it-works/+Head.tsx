@@ -8,14 +8,14 @@ import config from './+config';
 const HOW_IT_WORKS_SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: 'How LiftShift Works — Import, Analyze, Improve Your Training',
+  headline: 'How Sinew & Reason Works — Import, Analyze, Improve Your Training',
   description:
-    'Import workout logs from Hevy, Strong, Lyfta, or CSV. LiftShift computes training volume, PRs, muscle balance, and exercise trends locally in your browser.',
+    'Import workout logs from Hevy, Strong, Lyfta, or CSV. Sinew & Reason computes training volume, PRs, muscle balance, and exercise trends locally in your browser.',
   proficiencyLevel: 'Beginner',
-  author: { '@type': 'Organization', name: 'LiftShift', url: 'https://liftshift.app/' },
-  publisher: { '@type': 'Organization', name: 'LiftShift', url: 'https://liftshift.app/' },
-  url: 'https://liftshift.app/how-it-works/',
-  mainEntityOfPage: 'https://liftshift.app/how-it-works/',
+  author: { '@type': 'Organization', name: 'Sinew & Reason', url: 'https://sinew-reason.vercel.app/' },
+  publisher: { '@type': 'Organization', name: 'Sinew & Reason', url: 'https://sinew-reason.vercel.app/' },
+  url: 'https://sinew-reason.vercel.app/how-it-works/',
+  mainEntityOfPage: 'https://sinew-reason.vercel.app/how-it-works/',
 });
 
 function Head() {

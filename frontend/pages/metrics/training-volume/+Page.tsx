@@ -18,7 +18,7 @@ function Page() {
             Training volume is the total amount of weight you move in a given period, expressed in your preferred unit (kilograms or pounds). It\u2019s the simplest way to quantify how much work your muscles are doing.
           </p>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift calculates volume as:
+            Sinew & Reason calculates volume as:
           </p>
           <div className="rounded-2xl border border-emerald-500/25 bg-emerald-500/10 p-4 mt-6">
             <p className="text-slate-300 text-sm leading-relaxed">
@@ -26,12 +26,12 @@ function Page() {
             </p>
           </div>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Example: if you bench press 100 kg for 3 sets of 8 reps, your bench press volume for that workout is 100 \u00d7 8 \u00d7 3 = <strong className="text-white">2,400 kg</strong>. LiftShift sums this across all exercises to give your total workout volume.
+            Example: if you bench press 100 kg for 3 sets of 8 reps, your bench press volume for that workout is 100 \u00d7 8 \u00d7 3 = <strong className="text-white">2,400 kg</strong>. Sinew & Reason sums this across all exercises to give your total workout volume.
           </p>
         </section>
 
         <div className="rounded-xl border border-white/10 overflow-hidden max-w-lg mx-auto">
-          <img src={assetPath('/images/misc/hypertrophy.avif')} alt="LiftShift training volume analysis with scatter plot" loading="lazy" className="w-full" />
+          <img src={assetPath('/images/misc/hypertrophy.avif')} alt="Sinew & Reason training volume analysis with scatter plot" loading="lazy" className="w-full" />
         </div>
 
         <section>
@@ -51,7 +51,7 @@ function Page() {
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">How to interpret volume trends</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Volume trends are most useful when compared over time. LiftShift shows you:
+            Volume trends are most useful when compared over time. Sinew & Reason shows you:
           </p>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
             <li><strong className="text-white">Session volume</strong> \u2014 How much work you did in a single workout.</li>
@@ -67,14 +67,14 @@ function Page() {
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">Volume vs. muscle growth</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Higher volume is not always better. Research suggests there\u2019s a per-session volume ceiling beyond which additional sets provide diminishing returns and may increase fatigue without additional stimulus. LiftShift doesn\u2019t prescribe how much volume you should do \u2014 it shows you what you\u2019re actually doing so you can compare it against your own goals and reference research.
+            Higher volume is not always better. Research suggests there\u2019s a per-session volume ceiling beyond which additional sets provide diminishing returns and may increase fatigue without additional stimulus. Sinew & Reason doesn\u2019t prescribe how much volume you should do \u2014 it shows you what you\u2019re actually doing so you can compare it against your own goals and reference research.
           </p>
         </section>
 
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">Volume zone scoring</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift assigns each muscle group a volume zone based on your recent training:
+            Sinew & Reason assigns each muscle group a volume zone based on your recent training:
           </p>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
             <li><strong className="text-white">Maintenance</strong> \u2014 Volume is within the range that maintains current muscle size and strength. You\u2019re doing enough to hold ground but not enough to drive significant growth.</li>
@@ -89,7 +89,7 @@ function Page() {
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">Caveats</h2>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
-            <li>Volume counts all sets equally \u2014 a warm-up set of 10 rep counts the same as a working set to failure. LiftShift\u2019s set-type labels help distinguish these, but total volume is a blunt measurement.</li>
+            <li>Volume counts all sets equally \u2014 a warm-up set of 10 rep counts the same as a working set to failure. Sinew & Reason\u2019s set-type labels help distinguish these, but total volume is a blunt measurement.</li>
             <li>Volume doesn\u2019t account for proximity to failure, tempo, or range of motion. Two workouts with identical volume numbers can produce very different training effects.</li>
             <li>Bodyweight exercises are included in volume if you\u2019ve logged a weight. If you don\u2019t log bodyweight for pull-ups or dips, those exercises contribute zero volume \u2014 which undercounts your actual work.</li>
             <li>Volume alone is not a measure of workout quality. Use it as one data point among many.</li>

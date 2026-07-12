@@ -8,7 +8,7 @@ export const SET_BY_SET_SECTION: HowItWorksSection = {
     {
       type: 'p',
       text:
-        'Open any past workout and LiftShift analyzes every single set — comparing each to the one before it — and gives you plain-English feedback. Beginners learn how to progress faster. Experienced lifters spot patterns they\'d miss.',
+        'Open any past workout and Sinew & Reason analyzes every single set — comparing each to the one before it — and gives you plain-English feedback. Beginners learn how to progress faster. Experienced lifters spot patterns they\'d miss.',
     },
   ],
   children: [
@@ -20,7 +20,7 @@ export const SET_BY_SET_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift compares each set to the previous set on the same exercise. It detects what changed (same weight, weight increase, weight decrease, or support change for assisted lifts), how much output changed, and assigns one of 19 scenarios. Each scenario generates a short badge, a tooltip with exact numbers, an explanation of why it happened, and a suggestion for next session.',
+            'Sinew & Reason compares each set to the previous set on the same exercise. It detects what changed (same weight, weight increase, weight decrease, or support change for assisted lifts), how much output changed, and assigns one of 19 scenarios. Each scenario generates a short badge, a tooltip with exact numbers, an explanation of why it happened, and a suggestion for next session.',
         },
       ],
     },
@@ -74,7 +74,7 @@ export const SET_BY_SET_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'When LiftShift analyzes the overall quality of your sets for an exercise in a workout, it also tells you whether to stay at your current top weight, increase it, or reduce it — with specific numbers. For example: "At 80 kg, you hit at least 8 reps. Keep this load until you can repeat 10+ reps, then move to 82.5 kg."',
+            'When Sinew & Reason analyzes the overall quality of your sets for an exercise in a workout, it also tells you whether to stay at your current top weight, increase it, or reduce it — with specific numbers. For example: "At 80 kg, you hit at least 8 reps. Keep this load until you can repeat 10+ reps, then move to 82.5 kg."',
         },
       ],
     },

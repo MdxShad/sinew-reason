@@ -168,7 +168,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
                     Your workout app logs,
                   </span>
                   <span className="block bg-gradient-to-r from-emerald-300 via-emerald-400 to-green-400 bg-clip-text text-transparent pb-2" style={FANCY_FONT}>
-                    LiftShift answers.
+                    Sinew & Reason answers.
                   </span>
                   <span className={`block ${isLight ? 'text-slate-600' : 'text-slate-400'} text-2xl sm:text-2xl lg:text-3xl xl:text-4xl mt-2`} style={FANCY_FONT}>
                     Free & open-source.
@@ -203,21 +203,21 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
           </section>
 
           {/* ========== WHY LIFTSHIFT SECTION ========== */}
-          <section id="why-liftshift" className="relative z-10 px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <section id="why-sinew-reason" className="relative z-10 px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-16">
                 <h2 className={`text-3xl sm:text-4xl font-bold tracking-tight mb-4 ${isLight ? 'text-slate-900' : 'text-slate-200'}`} style={FANCY_FONT}>
                   What your workout app doesn&apos;t tell you
                 </h2>
                 <p className={`max-w-2xl mx-auto text-lg ${isLight ? 'text-slate-600' : 'text-slate-400'}`}>
-                  Hevy, Strong, and Lyfta are great at logging. But their built-in charts leave you guessing. LiftShift gives you the answers you actually want.
+                  Hevy, Strong, and Lyfta are great at logging. But their built-in charts leave you guessing. Sinew & Reason gives you the answers you actually want.
                 </p>
               </div>
 
               {/* Muscle heatmaps, image: 1.avif */}
               <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
                 <div className="lg:order-2 rounded-2xl overflow-hidden aspect-[1/1]">
-                  <img src={assetPath('/images/misc/weeklyset.avif')} alt="LiftShift interactive muscle heatmap with exercise drill-down" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
+                  <img src={assetPath('/images/misc/weeklyset.avif')} alt="Sinew & Reason interactive muscle heatmap with exercise drill-down" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
                 </div>
                 <div className="lg:order-1">
                   <div className="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center mb-4">
@@ -236,7 +236,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
               {/* Plateau detection, image: 2.avif */}
               <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
                 <div className="lg:order-1 rounded-2xl overflow-hidden aspect-[4/3]">
-                  <img src={assetPath('/images/misc/plateau.avif')} alt="LiftShift exercise status: Getting stronger, Plateauing, Taking a dip" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
+                  <img src={assetPath('/images/misc/plateau.avif')} alt="Sinew & Reason exercise status: Getting stronger, Plateauing, Taking a dip" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
                 </div>
                 <div className="lg:order-2">
                   <div className="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center mb-4">
@@ -244,7 +244,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
                   </div>
                   <h3 className={`text-2xl font-bold ${isLight ? 'text-slate-900' : 'text-slate-200'} mb-3`}>Plateau detection that actually helps</h3>
                   <p className={`${isLight ? 'text-slate-600' : 'text-slate-400'} leading-relaxed mb-3`}>
-                    Every exercise gets a clear status, Getting stronger, Plateauing, or Taking a dip, with confidence levels. When you&apos;re stuck, LiftShift suggests exactly what to change: add 1 rep, bump 2.5 kg, or deload.
+                    Every exercise gets a clear status, Getting stronger, Plateauing, or Taking a dip, with confidence levels. When you&apos;re stuck, Sinew & Reason suggests exactly what to change: add 1 rep, bump 2.5 kg, or deload.
                   </p>
                   <p className="text-slate-500 text-sm">
                     Static vs general plateaus &middot; Per-exercise trend analysis &middot; Evidence badges
@@ -255,7 +255,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
               {/* Set-by-set, image: 5.avif */}
               <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
                 <div className="lg:order-2 rounded-2xl overflow-hidden aspect-[4/3]">
-                  <img src={assetPath('/images/misc/setbyset.avif')} alt="LiftShift set-by-set coaching feedback on each set" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
+                  <img src={assetPath('/images/misc/setbyset.avif')} alt="Sinew & Reason set-by-set coaching feedback on each set" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
                 </div>
                 <div className="lg:order-1">
                   <div className="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center mb-4">
@@ -263,7 +263,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
                   </div>
                   <h3 className={`text-2xl font-bold ${isLight ? 'text-slate-900' : 'text-slate-200'} mb-3`}>Set-by-set coaching feedback</h3>
                   <p className={`${isLight ? 'text-slate-600' : 'text-slate-400'} leading-relaxed mb-3`}>
-                    Open any past workout. LiftShift analyzes every set across 19 scenarios, normal fatigue, premature weight jumps, effective back-off sets, with plain-English badges and improvement suggestions.
+                    Open any past workout. Sinew & Reason analyzes every set across 19 scenarios, normal fatigue, premature weight jumps, effective back-off sets, with plain-English badges and improvement suggestions.
                   </p>
                   <p className="text-slate-500 text-sm">
                     19 feedback scenarios &middot; Weight-up/down suggestions &middot; Drop set &amp; AMRAP detection
@@ -274,7 +274,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
               {/* AI export, image: AI.avif */}
               <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
                 <div className="lg:order-2 rounded-2xl overflow-hidden aspect-[1/1]">
-                  <img src={assetPath('/images/misc/AI.avif')} alt="LiftShift AI analysis prompt generator" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
+                  <img src={assetPath('/images/misc/AI.avif')} alt="Sinew & Reason AI analysis prompt generator" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
                 </div>
                 <div className="lg:order-1">
                   <div className="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center mb-4">
@@ -293,7 +293,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
               {/* Hypertrophy scatter, image: hypertrophy.avif */}
               <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
                 <div className="lg:order-1 rounded-2xl overflow-hidden aspect-[1/1]">
-                  <img src={assetPath('/images/misc/hypertrophy.avif')} alt="LiftShift hypertrophy scatter plot showing volume vs progressive overload by muscle" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
+                  <img src={assetPath('/images/misc/hypertrophy.avif')} alt="Sinew & Reason hypertrophy scatter plot showing volume vs progressive overload by muscle" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
                 </div>
                 <div className="lg:order-2">
                   <div className="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center mb-4">
@@ -312,7 +312,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
               {/* Calendar filtering, image: calender.avif */}
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 <div className="lg:order-2 rounded-2xl overflow-hidden aspect-[1/1]">
-                  <img src={assetPath('/images/misc/calender.avif')} alt="LiftShift calendar filtering with date range selection and filtered dashboard" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
+                  <img src={assetPath('/images/misc/calender.avif')} alt="Sinew & Reason calendar filtering with date range selection and filtered dashboard" loading="lazy" className={`w-full h-full object-contain ${isLight ? 'invert' : ''}`} />
                 </div>
                 <div className="lg:order-1">
                   <div className="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center mb-4">
@@ -363,19 +363,19 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSelectPlatform, onTr
             <h3 className={`font-semibold mb-3 ${isLight ? 'text-slate-900' : 'text-white'}`}>Company</h3>
             <ul className="space-y-2">
               <li><a href={assetPath('privacy/')} className={`${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-400 hover:text-emerald-400'} transition-colors duration-200`}>Privacy</a></li>
-              <li><a href="https://github.com/aree6/LiftShift" target="_blank" rel="noopener noreferrer" className={`${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-400 hover:text-emerald-400'} transition-colors duration-200`}>GitHub</a></li>
-              <li><a href="https://github.com/aree6/LiftShift/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" className={`${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-400 hover:text-emerald-400'} transition-colors duration-200`}>License (AGPL-3.0)</a></li>
+              <li><a href="https://github.com/MdxShad/sinew-reason" target="_blank" rel="noopener noreferrer" className={`${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-400 hover:text-emerald-400'} transition-colors duration-200`}>GitHub</a></li>
+              <li><a href="https://github.com/MdxShad/sinew-reason/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" className={`${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-400 hover:text-emerald-400'} transition-colors duration-200`}>License (AGPL-3.0)</a></li>
             </ul>
           </div>
           <div className="col-span-2 sm:col-span-1">
-            <h3 className={`font-semibold mb-3 ${isLight ? 'text-slate-900' : 'text-white'}`}>LiftShift</h3>
+            <h3 className={`font-semibold mb-3 ${isLight ? 'text-slate-900' : 'text-white'}`}>Sinew & Reason</h3>
             <p className="text-slate-500 leading-relaxed text-xs">
               Free and open source workout analytics. No account needed. Runs locally in your browser.
             </p>
           </div>
         </div>
         <div className={`max-w-6xl mx-auto mt-8 pt-6 border-t text-center text-xs ${isLight ? 'border-black/5 text-slate-500' : 'border-white/5 text-slate-600'}`}>
-          &copy; {new Date().getFullYear()} LiftShift. Open source under AGPL-3.0.
+          &copy; {new Date().getFullYear()} Sinew & Reason. Open source under AGPL-3.0.
         </div>
       </footer>
 

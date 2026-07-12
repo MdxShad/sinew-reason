@@ -7,7 +7,7 @@ import { assetPath } from '../../constants';
 function Page() {
   return (
     <InfoShell
-      title="About LiftShift"
+      title="About Sinew & Reason"
       subtitle="A free and open source workout analytics tool (AGPL-3.0). Connect Hevy, Strong, or Lyfta and get answers your logging app doesn't give you &mdash; muscle heatmaps, plateau detection, set-by-set feedback, and AI-ready exports. Everything runs in your browser."
       activeNav={null}
     >
@@ -15,12 +15,12 @@ function Page() {
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">Open source</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            LiftShift is fully open source under the <strong>AGPL-3.0</strong> license. The entire codebase is available on <a href="https://github.com/aree6/LiftShift" className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">GitHub</a>. You can audit the code, run it locally, or contribute. No hidden telemetry, no paywalls, no server-side data collection.
+            Sinew & Reason is fully open source under the <strong>AGPL-3.0</strong> license. The entire codebase is available on <a href="https://github.com/MdxShad/sinew-reason" className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">GitHub</a>. This project is a modified and rebranded derivative of <a href="https://github.com/aree6/LiftShift" className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">LiftShift</a>. You can audit the code, run it locally, or contribute. No hidden telemetry, no paywalls, no server-side data collection.
           </p>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-white mb-3">What LiftShift does</h2>
+          <h2 className="text-lg font-semibold text-white mb-3">What Sinew & Reason does</h2>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
             <li>Imports workout data from Hevy, Strong, and Lyfta (API sync or CSV).</li>
             <li>Builds interactive muscle heatmaps with per-exercise drill-down, volume zone scoring, and muscle balance analysis.</li>
@@ -34,21 +34,21 @@ function Page() {
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-white mb-3">What makes LiftShift different</h2>
+          <h2 className="text-lg font-semibold text-white mb-3">What makes Sinew & Reason different</h2>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Hevy, Strong, and Lyfta are great workout loggers. LiftShift is a workout analyst. Your app shows you what you did. LiftShift tells you what it means &mdash; and what to do next.
+            Hevy, Strong, and Lyfta are great workout loggers. Sinew & Reason is a workout analyst. Your app shows you what you did. Sinew & Reason tells you what it means &mdash; and what to do next.
           </p>
           <p className="text-slate-300 leading-relaxed mb-4">
-            Most analytics tools give you dashboards full of numbers you have to interpret yourself. LiftShift gives you status labels, coaching feedback, and tiny actionable suggestions you can try next session. See the <a href={assetPath('how-it-works/')} className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">How it works</a> guide for a complete walkthrough.
+            Most analytics tools give you dashboards full of numbers you have to interpret yourself. Sinew & Reason gives you status labels, coaching feedback, and tiny actionable suggestions you can try next session. See the <a href={assetPath('how-it-works/')} className="text-emerald-300/80 hover:text-emerald-400 transition-colors duration-200">How it works</a> guide for a complete walkthrough.
           </p>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-white mb-3">What LiftShift does not do</h2>
+          <h2 className="text-lg font-semibold text-white mb-3">What Sinew & Reason does not do</h2>
           <ul className="list-disc list-inside space-y-1 text-slate-300 leading-relaxed">
             <li>It is not a workout program generator or coaching service.</li>
             <li>It is not medical advice or nutrition tracking.</li>
-            <li>It does not store your training history on LiftShift servers.</li>
+            <li>It does not store your training history on Sinew & Reason servers.</li>
             <li>It does not charge subscription fees. Every feature is free.</li>
           </ul>
         </section>

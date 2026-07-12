@@ -8,8 +8,8 @@ import config from './+config';
 const FEATURES_SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'LiftShift Features',
-  description: 'Everything LiftShift can do with your workout data.',
+  name: 'Sinew & Reason Features',
+  description: 'Everything Sinew & Reason can do with your workout data.',
   itemListElement: [
     {
       '@type': 'ListItem',

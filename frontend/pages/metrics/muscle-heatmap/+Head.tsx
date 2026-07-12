@@ -9,8 +9,8 @@ const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'DefinedTerm',
   'name': 'Muscle Heatmap',
-  'description': 'A muscle heatmap in LiftShift is a visual estimate of which muscles your training emphasises, based on logged exercises with rolling 7-day windows and personalised volume zones.',
-  'inDefinedTermSet': { '@type': 'DefinedTermSet', 'name': 'LiftShift Metrics Glossary' },
+  'description': 'A muscle heatmap in Sinew & Reason is a visual estimate of which muscles your training emphasises, based on logged exercises with rolling 7-day windows and personalised volume zones.',
+  'inDefinedTermSet': { '@type': 'DefinedTermSet', 'name': 'Sinew & Reason Metrics Glossary' },
 });
 
 function Head() {

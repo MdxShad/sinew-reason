@@ -20,7 +20,7 @@ export const KEY_METRICS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'A "set" is one logged set. A "workout" (or session) is a full group of sets done on the same day. LiftShift uses workouts to talk about consistency, and sets to talk about training volume.',
+            'A "set" is one logged set. A "workout" (or session) is a full group of sets done on the same day. Sinew & Reason uses workouts to talk about consistency, and sets to talk about training volume.',
         },
       ],
     },
@@ -32,7 +32,7 @@ export const KEY_METRICS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Volume is the "how much work did you do?" signal. LiftShift counts working sets and uses weight x reps (skipping warm-ups). Volume can be viewed per exercise, per muscle, or across your entire training history.',
+            'Volume is the "how much work did you do?" signal. Sinew & Reason counts working sets and uses weight x reps (skipping warm-ups). Volume can be viewed per exercise, per muscle, or across your entire training history.',
         },
         {
           type: 'p',
@@ -80,7 +80,7 @@ export const KEY_METRICS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift estimates your one-rep max using the Epley formula: weight x (1 + reps/30). It is an estimate — not a max-out test. Accuracy decreases at very high rep ranges (15+). Use it to compare strength across sessions even when you change rep ranges.',
+            'Sinew & Reason estimates your one-rep max using the Epley formula: weight x (1 + reps/30). It is an estimate — not a max-out test. Accuracy decreases at very high rep ranges (15+). Use it to compare strength across sessions even when you change rep ranges.',
         },
       ],
     },
@@ -92,7 +92,7 @@ export const KEY_METRICS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'LiftShift groups your sets by rep ranges to show your training emphasis: 1-5 reps (strength-focused), 6-12 reps (hypertrophy-focused), 13+ reps (endurance-focused). This helps you see if your recent training matches your goals.',
+            'Sinew & Reason groups your sets by rep ranges to show your training emphasis: 1-5 reps (strength-focused), 6-12 reps (hypertrophy-focused), 13+ reps (endurance-focused). This helps you see if your recent training matches your goals.',
         },
       ],
     },
@@ -112,7 +112,7 @@ export const KEY_METRICS_SECTION: HowItWorksSection = {
   cta: {
     text: 'See your own training volume, PRs, and stats:',
     links: [
-      { label: 'Open LiftShift →', hrefPath: '/' },
+      { label: 'Open Sinew & Reason →', hrefPath: '/' },
     ],
   },
 };

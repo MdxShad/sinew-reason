@@ -8,8 +8,8 @@ import config from './+config';
 const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  'name': 'Import Lyfta Workout Data into LiftShift',
-  'description': 'Step-by-step guide to importing Lyfta workout data into LiftShift for analytics via API key sync or CSV.',
+  'name': 'Import Lyfta Workout Data into Sinew & Reason',
+  'description': 'Step-by-step guide to importing Lyfta workout data into Sinew & Reason for analytics via API key sync or CSV.',
 });
 
 function Head() {

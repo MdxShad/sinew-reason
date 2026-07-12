@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://liftshift.app/sitemap.xml
+Sitemap: https://sinew-reason.vercel.app/sitemap.xml

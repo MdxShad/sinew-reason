@@ -20,7 +20,7 @@ export const MUSCLE_HEATMAPS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'Every logged exercise is matched to a known exercise in LiftShift\'s database. Each exercise has defined primary muscle(s) and secondary muscle(s). Primary muscles count at 1.0x, secondary at a configurable multiplier (default 0.5x).',
+            'Every logged exercise is matched to a known exercise in Sinew & Reason\'s database. Each exercise has defined primary muscle(s) and secondary muscle(s). Primary muscles count at 1.0x, secondary at a configurable multiplier (default 0.5x).',
         },
         {
           type: 'p',
@@ -32,7 +32,7 @@ export const MUSCLE_HEATMAPS_SECTION: HowItWorksSection = {
           tone: 'note',
           title: 'Exercise naming matters',
           text:
-            'If your exercise name doesn\'t match any known exercise, it won\'t appear on the heatmap. LiftShift uses fuzzy matching to catch variations, but very unusual names may need to be re-imported with standardized names.',
+            'If your exercise name doesn\'t match any known exercise, it won\'t appear on the heatmap. Sinew & Reason uses fuzzy matching to catch variations, but very unusual names may need to be re-imported with standardized names.',
         },
       ],
     },
@@ -124,7 +124,7 @@ export const MUSCLE_HEATMAPS_SECTION: HowItWorksSection = {
         {
           type: 'p',
           text:
-            'The dashboard tracks how concentrated your volume is across muscles. If your top 3 muscles get over 70% of your total volume, LiftShift flags it. You also get a radar chart view showing relative emphasis across all muscle groups in a single polar graph.',
+            'The dashboard tracks how concentrated your volume is across muscles. If your top 3 muscles get over 70% of your total volume, Sinew & Reason flags it. You also get a radar chart view showing relative emphasis across all muscle groups in a single polar graph.',
         },
       ],
     },

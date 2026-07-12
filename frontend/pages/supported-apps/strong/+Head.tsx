@@ -8,8 +8,8 @@ import config from './+config';
 const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  'name': 'Import Strong Workout Data into LiftShift',
-  'description': 'Step-by-step guide to exporting Strong workout data and importing it into LiftShift for analytics.',
+  'name': 'Import Strong Workout Data into Sinew & Reason',
+  'description': 'Step-by-step guide to exporting Strong workout data and importing it into Sinew & Reason for analytics.',
 });
 
 function Head() {

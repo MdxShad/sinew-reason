@@ -9,8 +9,8 @@ const SCHEMA = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'DefinedTerm',
   'name': '1RM (One-Rep Max)',
-  'description': 'A 1RM estimate is a calculated approximation of the maximum weight you could lift for a single repetition, based on a submaximal set in LiftShift.',
-  'inDefinedTermSet': { '@type': 'DefinedTermSet', 'name': 'LiftShift Metrics Glossary' },
+  'description': 'A 1RM estimate is a calculated approximation of the maximum weight you could lift for a single repetition, based on a submaximal set in Sinew & Reason.',
+  'inDefinedTermSet': { '@type': 'DefinedTermSet', 'name': 'Sinew & Reason Metrics Glossary' },
 });
 
 function Head() {

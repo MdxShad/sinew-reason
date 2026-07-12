@@ -3,6 +3,7 @@ import { Info, Sparkles, Menu } from 'lucide-react';
 import { useTheme } from '../theme/ThemeProvider';
 import { assetPath } from '../../constants';
 import { SEMI_FANCY_FONT } from '../../utils/ui/uiConstants';
+import { BRAND_NAME, BRAND_REPO } from '../../config/brand';
 
 const GithubIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -35,13 +36,13 @@ export const Navigation: React.FC<NavigationProps> = ({
           onClick={onLogoClick}
           className={`flex items-center gap-2 sm:gap-3 rounded-xl px-1.5 sm:px-2 py-1 transition-colors cursor-pointer ${isLight ? 'hover:bg-black/5' : 'hover:bg-white/5'}`}
         >
-          <img src={assetPath('/UI/logo.png')} alt="LiftShift Logo" className="w-6 h-6 sm:w-8 sm:h-8" />
-          <span className={`font-semibold text-sm sm:text-xl ${isLight ? 'text-slate-900' : 'text-white'}`} style={SEMI_FANCY_FONT}>LiftShift</span>
+          <img src={assetPath('/UI/logo.svg')} alt={`${BRAND_NAME} Logo`} className="w-6 h-6 sm:w-8 sm:h-8" />
+          <span className={`font-semibold text-sm sm:text-xl ${isLight ? 'text-slate-900' : 'text-white'}`} style={SEMI_FANCY_FONT}>{BRAND_NAME}</span>
         </button>
       ) : (
         <a href={assetPath('/')} className={`flex items-center gap-2 sm:gap-3 rounded-xl px-1.5 sm:px-2 py-1 transition-colors ${isLight ? 'hover:bg-black/5' : 'hover:bg-white/5'}`}>
-          <img src={assetPath('/UI/logo.png')} alt="LiftShift Logo" className="w-6 h-6 sm:w-8 sm:h-8" />
-          <span className={`font-semibold text-sm sm:text-xl ${isLight ? 'text-slate-900' : 'text-white'}`} style={SEMI_FANCY_FONT}>LiftShift</span>
+          <img src={assetPath('/UI/logo.svg')} alt={`${BRAND_NAME} Logo`} className="w-6 h-6 sm:w-8 sm:h-8" />
+          <span className={`font-semibold text-sm sm:text-xl ${isLight ? 'text-slate-900' : 'text-white'}`} style={SEMI_FANCY_FONT}>{BRAND_NAME}</span>
         </a>
       )}
 
@@ -94,7 +95,7 @@ export const Navigation: React.FC<NavigationProps> = ({
           </a>
         )}
         <a
-          href="https://github.com/aree6/LiftShift"
+          href={BRAND_REPO}
           target="_blank"
           rel="noopener noreferrer"
           className={`inline-flex items-center gap-1.5 transition-colors duration-200 text-sm font-medium ${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-300 hover:text-emerald-300'}`}
@@ -152,7 +153,7 @@ export const Navigation: React.FC<NavigationProps> = ({
             <span>Features</span>
           </a>
         )}
-        <a href="https://github.com/aree6/LiftShift" target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-1 text-xs px-1.5 py-1 transition-colors ${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-300 hover:text-emerald-200'}`}>
+        <a href={BRAND_REPO} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-1 text-xs px-1.5 py-1 transition-colors ${isLight ? 'text-slate-600 hover:text-emerald-600' : 'text-slate-300 hover:text-emerald-200'}`}>
           <GithubIcon className="w-2.5 h-2.5" />
           <span>GitHub</span>
         </a>
